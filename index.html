@@ -1,530 +1,525 @@
-<!DOCTYPE HTML>
-<!--
-	Dimension by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-	<title>Reg Almonte</title>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reginald M. Almonte — Technical Lead | AI &amp; Software Architecture</title>
+  <meta name="description" content="Technical Lead and Product Owner with 15+ years of experience in AI/LLM systems, RAG, AI-assisted software development (AI-DLC), and scalable software architecture." />
+  <meta property="og:title" content="Reginald M. Almonte — Technical Lead | AI &amp; Software Architecture" />
+  <meta property="og:description" content="Leading AI R&amp;D, RAG architectures, and AI-assisted development lifecycles for enterprise applications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://reg-almonte.github.io/" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            navy: {
+              800: '#1B365D',
+              900: '#0F223D',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    code, pre, .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
 </head>
-<body class="is-preload">
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
 
-	<!-- Wrapper -->
-	<div id="wrapper">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="#" class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-white">
+        <span class="flex h-7 w-7 items-center justify-center rounded-md bg-sky-500/15 font-mono text-xs font-bold text-sky-400 ring-1 ring-sky-500/30">RA</span>
+        <span>Reginald M. Almonte</span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm text-slate-400 md:flex">
+        <a href="#case-studies" class="transition hover:text-white">Case Studies</a>
+        <a href="#ai-dlc-explorer" class="transition hover:text-white">AI-DLC Explorer</a>
+        <a href="#skills" class="transition hover:text-white">Stack &amp; Skills</a>
+        <a href="#experience" class="transition hover:text-white">Experience</a>
+        <a href="#contact" class="transition hover:text-white">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="rounded-lg bg-sky-500 px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition hover:bg-sky-400">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
 
-		<!-- Header -->
-		<header id="header">
-			<div class="logo">
-				<span class="icon fa-gem"></span>
-			</div>
-			<div class="content">
-				<div class="inner">
-					<h1>Reg Almonte</h1>
-					<p>Software Engineer</p>
-				</div>
-			</div>
-			<nav>
-				<ul>
-					<li><a href="#intro">Intro</a></li>
-					<li><a href="#work">Work</a></li>
-					<li><a href="#about">About</a></li>
-					<li><a href="#contact">Contact</a></li>
-					<!--<li><a href="#elements">Elements</a></li>-->
-				</ul>
-			</nav>
-		</header>
+  <main class="mx-auto max-w-5xl px-6">
 
-		<!-- Main -->
-		<div id="main">
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24">
+      <div class="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-3.5 py-1 font-mono text-xs text-sky-300">
+        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        Technical Lead &amp; Product Owner • Yokohama, Japan
+      </div>
 
-			<!-- Intro -->
-			<article id="intro">
-				<h2 class="major">Intro</h2>
-				<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
-				<p>Hi, I'm Reg, a software engineer based in Yokohama. Currently, I work at <a
-						href="https://www.i-bridgejapan.co.jp/" target="_blank">iBRIDGE</a>, bringing over 15 years of
-					expertise in designing and implementing scalable software solutions across web, mobile, and desktop
-					platforms.</p>
-				<p>Throughout my career, I’ve spearheaded projects involving face recognition, speech recognition, body
-					joints tracking, and sign language recognition systems. Presently, I’m focused on developing a
-					web-based repository system for printable materials used in Japanese schools, leveraging the power
-					of Node.js and Azure platforms.</p>
-				<p>Please check out <a href="#work">my current and past work</a>.</p>
-				<p>I strive to evolve as a software engineer by continuously learning more technologies in my own time.
-					I aim to grow as a responsible global citizen by using my skills to contribute, even in small ways,
-					to positive social and environmental change. I am committed to leveraging technology to address
-					social issues, protect the environment, and create solutions that make a meaningful impact on the
-					world.</p>
-			</article>
+      <h1 class="mt-6 max-w-3xl text-3xl font-bold tracking-tight text-white sm:text-5xl sm:leading-[1.15]">
+        Architecting Production <span class="text-sky-400">AI Systems</span>, Agentic Workflows &amp; Reliable Software.
+      </h1>
 
-			<!-- Work -->
-			<article id="work">
-				<h2 class="major">Work</h2>
-				<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
-				<h3>Senior Software Engineer</h3>
-				<p><strong>i-BRIDGE Inc.</strong> | Yokohama, Japan | <em>03/2015 - Present</em></p>
-				<ul>
-					<li><strong>Lead Developer, Content Distribution Service (Node.js/Vue.js Web Application)</strong>
-						<ul>
-							<li>Link: <a href="https://risodistributionuserpageapp.azurewebsites.net"
-									target="_blank">https://risodistributionuserpageapp.azurewebsites.net</a></li>
-							<li>Developed a web-based repository for managing and distributing printable educational
-								materials to schools, streamlining the entire process from content creation to direct
-								printing on connected devices, making it easier for creators to upload materials and for
-								users to print them with minimal steps.</li>
-							<li>Contributed to the design and implementation of a RESTful API and Vue.js front-end that
-								enabled seamless content access, resulting in 20% faster retrieval times and enhanced
-								user interaction.</li>
-							<li>Spearheaded DevOps practices by implementing CI/CD pipelines, reducing deployment time
-								by 40% and ensuring 99.9% uptime.</li>
-							<li>Collaborated with stakeholders to define project requirements and worked closely with
-								cross-functional teams to ensure alignment with business goals.</li>
-							<li>Optimized database queries and reduced API latency by 30%, significantly improving
-								overall system performance.</li>
-							<li>Created a promotional video on how to use the website: <a
-									href="https://youtu.be/-fdGvFrnqiI?si=bVmWtITTBq8zaYdk"
-									target="_blank"><strong>(Youtube) コンテンツ配信サービス ご利用方法（音声有り）</strong></a></li>
-						</ul>
-					</li>
-					<li><strong>Lead Developer, AI and Body Tracking Applications (Node.js & iOS)</strong>
-						<ul>
-							<li>Implemented body tracking and joints recording features for iOS library, leveraging
-								RealityKit and USDZ for data preview.</li>
-							<li>This library is employed in Everymo App available on App Store: <a
-									href="https://apps.apple.com/jp/app/everymo/id6450245159"
-									target="_blank">everymo.</a></li>
-							<li>Developed a sign language recognition prototype app using TensorFlow/Keras, Node.js, and
-								Azure ML, based on Google’s Shuwa.</li>
-							<li>Designed and implemented 'in-house' iOS applications for sign language data collection,
-								including video and body joints recording using RealityKit, cloud storage, and AR-based
-								hand/body detection.</li>
-							<li>Developed an iPad-based face recognition system integrated with a web app using DLib's
-								Python API and WebSocket for real-time communication and database storage.</li>
-						</ul>
-					</li>
-					<li><strong>Project Manager, Time Management System (ASP.NET Core Web Application)</strong>
-						<ul>
-							<li>Led a team of developers and testers to build an employee attendance processing system.
-							</li>
-							<li>Developed project requirements, specifications, design documents, and a comprehensive
-								development plan.</li>
-							<li>Managed project timelines, conducted code reviews, and ensured adherence to requirements
-								and specifications.</li>
-						</ul>
-					</li>
-					<li><strong>Lead UI Developer, Windows v4 Printer Drivers (.NET Framework)</strong>
-						<ul>
-							<li>Developed printer drivers supporting multiple models using WPF and .NET with a
-								customizable UI based on the MVVM pattern.</li>
-							<li>Designed and implemented multi-platform UIs for desktop monitors, touch panels, and
-								Windows applications (WSDA/UWP).</li>
-							<li>Integrated test-driven development by creating automated unit and integration tests.
-							</li>
-						</ul>
-					</li>
-				</ul>
+      <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+        Technical Lead and software engineer with 15+ years of experience across software architecture, full-stack systems, and AI/ML. Currently leading an 8-member AI R&amp;D team building RAG applications, evaluation frameworks, and AI-assisted development lifecycles (AI-DLC) for enterprise clients.
+      </p>
 
-				<h3>Researcher/Software Developer</h3>
-				<p><strong>Digital Signal Processing (DSP) Laboratory</strong> | Quezon City, Philippines | <em>07/2011
-						- 03/2015</em></p>
-				<ul>
-					<li><strong>Lead Developer, English Tutor App with Pronunciation Evaluation</strong>
-						<ul>
-							<li>Led the development of HMM-based and phoneme-level speech recognition systems using
-								Tcl-based tools.</li>
-							<li>Automated data preprocessing, training, and testing workflows to optimize system
-								development.</li>
-							<li>Designed a pronunciation assessment system integrating speech recognition and logistic
-								regression, providing detailed feedback on mispronunciations and intonation.</li>
-							<li>Organized and managed speech data for systematic training and testing.</li>
-							<li>Deployed the app in schools for pilot testing, providing ongoing support and automated
-								testing with large datasets.</li>
-						</ul>
-					</li>
-				</ul>
+      <!-- Key Metrics Strip -->
+      <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+          <div class="font-mono text-2xl font-bold text-white">15+ Yrs</div>
+          <div class="mt-1 text-xs text-slate-400">Software Architecture &amp; Engineering</div>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+          <div class="font-mono text-2xl font-bold text-sky-400">8-Member</div>
+          <div class="mt-1 text-xs text-slate-400">AI R&amp;D Team Led (Devs &amp; QA)</div>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+          <div class="font-mono text-2xl font-bold text-emerald-400">-90%</div>
+          <div class="mt-1 text-xs text-slate-400">RAG History Retrieval Latency (10s &rarr; 1s)</div>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+          <div class="font-mono text-2xl font-bold text-amber-400">0.65 NDCG</div>
+          <div class="mt-1 text-xs text-slate-400">Ground-Truth Search Benchmark</div>
+        </div>
+      </div>
 
-				<h3>Technology Consultant</h3>
-				<p><strong>Hewlett Packard Asia Pacific</strong> | Taguig City, Philippines | <em>02/2010 - 07/2011</em>
-				</p>
-				<ul>
-					<li><strong>Technology Consultant, Global Data Quality Support Team</strong>
-						<ul>
-							<li>Provided support to ensure the business reports are delivered from the ESS and the data
-								provided to clients was accurate and correct.</li>
-							<li>Investigated and resolved reported data discrepancies originating from a global database
-								system handling production reports across various SAP repositories.</li>
-							<li>Created macro tools for faster validation of aggregated SQL tables from SAP
-								repositories.</li>
-							<li>Developed a tool that processes project incident information and creates reports for
-								member evaluation, issue analysis, and strategy planning.</li>
-						</ul>
-					</li>
-				</ul>
+      <!-- CTA Buttons -->
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a href="#case-studies" class="rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 transition hover:bg-slate-200">
+          Explore Architecture Case Studies
+        </a>
+        <a href="./resume.pdf" target="_blank" class="rounded-lg border border-slate-700 bg-slate-900 px-5 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-slate-500 hover:text-white">
+          Download Resume (PDF)
+        </a>
+        <a href="https://github.com/reg-almonte" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-800 px-4 py-2.5 text-sm font-medium text-slate-400 transition hover:text-white">
+          GitHub &nearr;
+        </a>
+      </div>
+    </section>
 
-			</article>
+    <hr class="border-slate-800/80" />
 
-			<!-- About -->
-			<article id="about">
-				<h2 class="major">About</h2>
-				<span class="image main"><img src="images/pic03.jpg" alt="" /></span>
-				<h1>About Me</h1>
+    <!-- Featured Architecture Case Studies -->
+    <section id="case-studies" class="py-16">
+      <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+        <div>
+          <span class="font-mono text-xs font-semibold uppercase tracking-wider text-sky-400">Proof of Work</span>
+          <h2 class="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">Featured Architecture Case Studies</h2>
+        </div>
+        <p class="text-xs text-slate-400">Sanitized architectural overviews from enterprise R&amp;D and production delivery.</p>
+      </div>
 
-				<p>Hello! I'm <strong>Reginald M. Almonte</strong>, a software engineer based in Yokohama. I specialize
-					in languages like JavaScript, Python, C#, and Java, and have a strong background in software
-					development, debugging, and optimization.</p>
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
 
-				<h2>Personal Background</h2>
-				<p>I was born on <strong>October 12, 1986</strong>, in <strong>Quezon City, Philippines</strong>. In
-					2015, I made the exciting move to Japan and have been living in <strong>Yokohama</strong> ever
-					since. The blend of traditional and modern culture in Japan, as well as the innovative tech scene,
-					has inspired me to continue pushing the boundaries of software development.</p>
+        <!-- Case Study 1 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-md bg-sky-500/15 px-2.5 py-1 font-mono text-xs font-medium text-sky-300">Agentic Engineering R&amp;D</span>
+              <span class="font-mono text-xs text-slate-400">2026 &ndash; Present</span>
+            </div>
+            <h3 class="mt-4 text-xl font-bold text-white">AI-Assisted Development Lifecycle (AI-DLC)</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">
+              Spearheaded R&amp;D and prototyping for an end-to-end AI-assisted SDLC designed to accelerate feature delivery while enforcing strict security, code quality, and automated test standards.
+            </p>
+            <div class="mt-4 rounded-xl border border-slate-800 bg-slate-950/80 p-3.5 font-mono text-xs text-slate-300">
+              <div class="text-slate-500">// Orchestration &amp; Guardrails</div>
+              <div class="mt-1 text-sky-300">10 Specialized Agents &rarr; 12 Dev Commands &rarr; HITL Quality &amp; Security Gates</div>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs text-slate-400">
+              <li>&bull; Covered requirements analysis, architecture, planning, review, testing, bug triage, and release engineering.</li>
+              <li>&bull; Built evaluation criteria measuring AI-generated outputs against enterprise engineering standards.</li>
+            </ul>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-1.5 border-t border-slate-800/80 pt-4 font-mono text-[11px] text-slate-300">
+            <span class="rounded bg-slate-800 px-2 py-0.5">Claude Code</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Dify</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">AI Agents</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">HITL Governance</span>
+          </div>
+        </article>
 
-				<h2>Career Journey</h2>
-				<p>My professional journey began after graduating <em>Cum Laude</em> with a Bachelor's degree in
-					Computer Engineering from the <strong>University of the Philippines</strong> in 2009. I started my
-					career as a Technology Consultant at Hewlett Packard Asia Pacific, where I provided data quality
-					support and developed tools for data validation and issue analysis.</p>
+        <!-- Case Study 2 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-md bg-emerald-500/15 px-2.5 py-1 font-mono text-xs font-medium text-emerald-300">Enterprise RAG Architecture</span>
+              <span class="font-mono text-xs text-emerald-400">~10s &rarr; 1s Latency</span>
+            </div>
+            <h3 class="mt-4 text-xl font-bold text-white">Enterprise HR RAG Chatbot Overhaul</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">
+              Redesigned the multi-session chat and historical conversation storage architecture for an enterprise HR assistant serving company policies, benefits, and internal knowledge.
+            </p>
+            <div class="mt-4 rounded-xl border border-slate-800 bg-slate-950/80 p-3.5 font-mono text-xs text-slate-300">
+              <div class="text-slate-500">// Bottleneck Resolution</div>
+              <div class="mt-1 text-emerald-300">3-Year Session History Query: ~10,000ms &rarr; ~1,000ms (90% faster)</div>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs text-slate-400">
+              <li>&bull; Improved data partitioning, session isolation, and retrieval indexing for multi-year conversation threads.</li>
+              <li>&bull; Hardened access control and scalability for concurrent enterprise users.</li>
+            </ul>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-1.5 border-t border-slate-800/80 pt-4 font-mono text-[11px] text-slate-300">
+            <span class="rounded bg-slate-800 px-2 py-0.5">RAG</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Python</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Azure OpenAI</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Session Architecture</span>
+          </div>
+        </article>
 
-				<p>In 2011, I transitioned to a role as a Researcher and Software Developer at the <strong>Digital
-						Signal Processing Laboratory</strong> in Quezon City. There, I led projects focusing on speech
-					recognition, pronunciation evaluation, and app development, which laid the foundation for my
-					expertise in machine learning and digital signal processing.</p>
+        <!-- Case Study 3 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-md bg-amber-500/15 px-2.5 py-1 font-mono text-xs font-medium text-amber-300">Search &amp; Evaluation</span>
+              <span class="font-mono text-xs text-amber-400">0.65 NDCG Baseline</span>
+            </div>
+            <h3 class="mt-4 text-xl font-bold text-white">AI-Powered Resume Search &amp; Ranking</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">
+              Led architectural overhaul and reimplementation of a semantic candidate-ranking prototype after identifying critical quality and security vulnerabilities in the legacy codebase.
+            </p>
+            <div class="mt-4 rounded-xl border border-slate-800 bg-slate-950/80 p-3.5 font-mono text-xs text-slate-300">
+              <div class="text-slate-500">// Empirical Evaluation Harness</div>
+              <div class="mt-1 text-amber-300">Ground-Truth Dataset &rarr; 0.65 NDCG | ~50% Precision Baseline</div>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs text-slate-400">
+              <li>&bull; Built automated ground-truth evaluation pipelines so ranking improvements can be measured objectively.</li>
+              <li>&bull; Guided AI engineers across vector/hybrid search, embeddings, and React/TypeScript frontend integration.</li>
+            </ul>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-1.5 border-t border-slate-800/80 pt-4 font-mono text-[11px] text-slate-300">
+            <span class="rounded bg-slate-800 px-2 py-0.5">Azure AI Search</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Embeddings</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">React / TS</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Dify</span>
+          </div>
+        </article>
 
-				<p>Since 2015, I've been working as a <strong>Senior Software Engineer at i-BRIDGE Inc.</strong> in
-					Yokohama. Here, I have led various projects, including content distribution services, body tracking
-					applications, time management systems, and multi-platform UI development. I take pride in driving
-					innovation and optimizing software development processes to meet business goals.</p>
+        <!-- Case Study 4 -->
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-md bg-purple-500/15 px-2.5 py-1 font-mono text-xs font-medium text-purple-300">Full-Stack &amp; DevOps</span>
+              <span class="font-mono text-xs text-purple-300">99.9% Uptime</span>
+            </div>
+            <h3 class="mt-4 text-xl font-bold text-white">High-Throughput Content Distribution Service</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">
+              Led full-stack development of a production REST API and web platform, re-engineering database access patterns and Azure DevOps release pipelines.
+            </p>
+            <div class="mt-4 rounded-xl border border-slate-800 bg-slate-950/80 p-3.5 font-mono text-xs text-slate-300">
+              <div class="text-slate-500">// Production Impact</div>
+              <div class="mt-1 text-purple-300">-70% API Latency | -60% Deployment Time | 99.9% SLA</div>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs text-slate-400">
+              <li>&bull; Profiled and optimized slow SQL queries under load, cutting endpoint latency by up to 70%.</li>
+              <li>&bull; Built automated unit, regression, and performance suites integrated into Azure DevOps CI/CD.</li>
+            </ul>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-1.5 border-t border-slate-800/80 pt-4 font-mono text-[11px] text-slate-300">
+            <span class="rounded bg-slate-800 px-2 py-0.5">Node.js</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Vue.js</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">Azure DevOps</span>
+            <span class="rounded bg-slate-800 px-2 py-0.5">CI/CD</span>
+          </div>
+        </article>
 
-				<h2>Hobbies & Interests</h2>
-				<p>Outside of work, I have a passion for <strong>Web-App Development, Coding Games, and Automation
-						Tools</strong>. I am constantly exploring new technologies and keeping up-to-date with the
-					latest trends in the industry. I also enjoy learning <strong>Prompt Engineering</strong>, as well as
-					expanding my knowledge in <strong>Machine Learning and AI</strong>.</p>
+      </div>
+    </section>
 
-				<p>Away from the keyboard, I enjoy listening to <strong>Music</strong> and <strong>Podcasts</strong>,
-					reading <strong>Books</strong>, exploring <strong>Nature</strong>, and tending to my
-					<strong>Plants</strong>. These hobbies keep me grounded and provide a refreshing balance, while also
-					fueling my creativity and curiosity—qualities that are essential in my work as a software engineer.
-				</p>
+    <hr class="border-slate-800/80" />
 
-				<h2>Get In Touch</h2>
-				<p>If you'd like to connect or learn more about my work, feel free to reach out via email at <a
-						href="mailto:reg.almonte@gmail.com">reg.almonte@gmail.com</a> or connect with me on <a
-						href="https://www.linkedin.com/in/reginald-a-4979a52b9/" target="_blank">LinkedIn</a>.</p>
+    <!-- Interactive AI-DLC Pipeline Explorer -->
+    <section id="ai-dlc-explorer" class="py-16">
+      <div class="max-w-2xl">
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-sky-400">Interactive Architecture View</span>
+        <h2 class="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">AI-DLC Workflow &amp; Guardrail Explorer</h2>
+        <p class="mt-2 text-sm text-slate-400">
+          Select a lifecycle stage below to inspect how specialized AI agents, commands, and human-in-the-loop (HITL) checks collaborate without compromising security or code quality.
+        </p>
+      </div>
 
-			</article>
+      <div class="mt-8 rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+        <!-- Stage Selector Tabs -->
+        <div id="stage-tabs" class="flex flex-wrap gap-2 border-b border-slate-800 pb-4">
+          <button data-stage="requirements" class="stage-btn rounded-lg bg-sky-500 px-3.5 py-2 font-mono text-xs font-semibold text-slate-950 transition">
+            01. Requirements &amp; Triage
+          </button>
+          <button data-stage="architecture" class="stage-btn rounded-lg bg-slate-800 px-3.5 py-2 font-mono text-xs font-medium text-slate-300 transition hover:bg-slate-700">
+            02. Architecture &amp; Planning
+          </button>
+          <button data-stage="implementation" class="stage-btn rounded-lg bg-slate-800 px-3.5 py-2 font-mono text-xs font-medium text-slate-300 transition hover:bg-slate-700">
+            03. Agentic Implementation
+          </button>
+          <button data-stage="verification" class="stage-btn rounded-lg bg-slate-800 px-3.5 py-2 font-mono text-xs font-medium text-slate-300 transition hover:bg-slate-700">
+            04. Security, Review &amp; QA
+          </button>
+          <button data-stage="release" class="stage-btn rounded-lg bg-slate-800 px-3.5 py-2 font-mono text-xs font-medium text-slate-300 transition hover:bg-slate-700">
+            05. Release &amp; Evaluation
+          </button>
+        </div>
 
-			<!-- Contact -->
-			<article id="contact">
-				<h2 class="major">Contact</h2>
-				<form method="post" action="#">
-					<div class="fields">
-						<div class="field half">
-							<label for="name">Name</label>
-							<input type="text" name="name" id="name" />
-						</div>
-						<div class="field half">
-							<label for="email">Email</label>
-							<input type="text" name="email" id="email" />
-						</div>
-						<div class="field">
-							<label for="message">Message</label>
-							<textarea name="message" id="message" rows="4"></textarea>
-						</div>
-					</div>
-					<ul class="actions">
-						<li><input type="submit" value="Send Message" class="primary" /></li>
-						<li><input type="reset" value="Reset" /></li>
-					</ul>
-				</form>
-				<ul class="icons">
-					<li><a href="https://x.com/regalmonte" class="icon fa-brands fa-twitter"><span class="label">X</span></a></li>
-					<li><a href="https://dev.to/regalmonte" class="icon fa-brands fa-dev"><span class="label">DEV</span></a></li>
-					<li><a href="https://www.linkedin.com/in/reginald-a-4979a52b9/"
-							class="icon fa-brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-					<li><a href="https://github.com/reg-almonte" target="_blank" class="icon fa-brands fa-github"><span class="label">Github</span></a></li>
-				</ul>
-			</article>
+        <!-- Stage Output Panel -->
+        <div id="stage-panel" class="mt-6 grid gap-6 md:grid-cols-3">
+          <div class="md:col-span-2">
+            <div class="font-mono text-xs text-sky-400" id="stage-tag">STAGE 01 // DISCOVERY &amp; SCOPING</div>
+            <h3 class="mt-1 text-lg font-bold text-white" id="stage-title">Structured Requirements &amp; Acceptance Criteria</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300" id="stage-desc">
+              Specialized analysis agents decompose ambiguous client requests into structured specifications, edge cases, and testable acceptance criteria before a single line of code is generated.
+            </p>
+            <div class="mt-4">
+              <div class="font-mono text-xs font-semibold text-slate-400">Artifacts &amp; Commands Generated:</div>
+              <ul id="stage-artifacts" class="mt-2 space-y-1.5 font-mono text-xs text-slate-200">
+                <li>&gt; /analyze-requirements &rarr; Functional &amp; non-functional spec</li>
+                <li>&gt; /triage-issue &rarr; Root-cause hypothesis &amp; impact boundary</li>
+              </ul>
+            </div>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950 p-4">
+            <div class="font-mono text-xs font-semibold text-amber-400">HITL Governance Gate</div>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300" id="stage-gate">
+              Product Owner &amp; Tech Lead verify scope alignment, data privacy constraints, and priority order before approving sprint execution.
+            </p>
+            <div class="mt-4 border-t border-slate-800 pt-3 font-mono text-[11px] text-emerald-400" id="stage-metric">
+              Goal: Prevent downstream rework &amp; prompt drift
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-			<!-- Elements -->
-			<article id="elements">
-				<h2 class="major">Elements</h2>
+    <hr class="border-slate-800/80" />
 
-				<section>
-					<h3 class="major">Text</h3>
-					<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is
-						<em>emphasized</em>.
-						This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-						This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a
-							href="#">this is a link</a>.
-					</p>
-					<hr />
-					<h2>Heading Level 2</h2>
-					<h3>Heading Level 3</h3>
-					<h4>Heading Level 4</h4>
-					<h5>Heading Level 5</h5>
-					<h6>Heading Level 6</h6>
-					<hr />
-					<h4>Blockquote</h4>
-					<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus
-						euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis
-						iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem
-						ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-					<h4>Preformatted</h4>
-					<pre><code>i = 0;
+    <!-- Technical Skills Matrix -->
+    <section id="skills" class="py-16">
+      <span class="font-mono text-xs font-semibold uppercase tracking-wider text-sky-400">Core Competencies</span>
+      <h2 class="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">Technical Stack &amp; Leadership</h2>
 
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
-}
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
+          <h3 class="font-mono text-sm font-semibold text-sky-400">AI &amp; ML Engineering</h3>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-200">
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Generative AI / LLMs</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">RAG Architecture</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">AI Agents &amp; Orchestration</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Vector &amp; Hybrid Search</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Embeddings</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Model Evaluation (NDCG/Precision)</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Prompt Engineering</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">AI-Assisted Dev (AI-DLC)</span>
+          </div>
+        </div>
 
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-				</section>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
+          <h3 class="font-mono text-sm font-semibold text-emerald-400">Languages, Cloud &amp; Tools</h3>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-200">
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Python</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">TypeScript / JavaScript</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">React / Vue.js</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Node.js</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">C# / .NET</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Azure OpenAI &amp; AI Search</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Claude Code &amp; Dify</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Azure DevOps / CI/CD</span>
+          </div>
+        </div>
 
-				<section>
-					<h3 class="major">Lists</h3>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
+          <h3 class="font-mono text-sm font-semibold text-amber-400">Architecture &amp; Leadership</h3>
+          <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-200">
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Technical Leadership</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">System &amp; Clean Architecture</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Product Ownership</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Enterprise Client Management</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Security &amp; Code Reviews</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Automated Testing</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">Mentoring &amp; R&amp;D</span>
+            <span class="rounded-md bg-slate-800/90 px-2.5 py-1">English (Fluent) / JLPT N4</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-					<h4>Unordered</h4>
-					<ul>
-						<li>Dolor pulvinar etiam.</li>
-						<li>Sagittis adipiscing.</li>
-						<li>Felis enim feugiat.</li>
-					</ul>
+    <hr class="border-slate-800/80" />
 
-					<h4>Alternate</h4>
-					<ul class="alt">
-						<li>Dolor pulvinar etiam.</li>
-						<li>Sagittis adipiscing.</li>
-						<li>Felis enim feugiat.</li>
-					</ul>
+    <!-- Experience & Education Timeline -->
+    <section id="experience" class="py-16">
+      <span class="font-mono text-xs font-semibold uppercase tracking-wider text-sky-400">Career Track</span>
+      <h2 class="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">Experience &amp; Education</h2>
 
-					<h4>Ordered</h4>
-					<ol>
-						<li>Dolor pulvinar etiam.</li>
-						<li>Etiam vel felis viverra.</li>
-						<li>Felis enim feugiat.</li>
-						<li>Dolor pulvinar etiam.</li>
-						<li>Etiam vel felis lorem.</li>
-						<li>Felis enim et feugiat.</li>
-					</ol>
-					<h4>Icons</h4>
-					<ul class="icons">
-						<li><a href="https://x.com/regalmonte" class="fa-brands fa-x-twitter"><span
-									class="label">X</span></a></li>
-						<li><a href="https://dev.to/regalmonte" class="fa-brands fa-dev"><span
-									class="label">DEV</span></a></li>
-						<li><a href="https://www.linkedin.com/in/reginald-a-4979a52b9/"
-								class="fa-brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-						<li><a href="https://github.com/reg-almonte" target="_blank" class="fa-brands fa-github"><span
-									class="label">GitHub</span></a></li>
-					</ul>
+      <div class="mt-8 space-y-8 border-l border-slate-800 pl-6">
+        <div class="relative">
+          <span class="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-sky-400 ring-4 ring-slate-950"></span>
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-lg font-bold text-white">Senior Software Engineer / Technical Lead / Product Owner</h3>
+            <span class="font-mono text-xs text-sky-400">Mar 2015 &ndash; Present</span>
+          </div>
+          <div class="text-sm font-medium text-slate-400">i-BRIDGE Inc. &bull; Yokohama, Japan</div>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            Lead an 8-member AI R&amp;D team (5 Engineers, 3 QA) delivering enterprise RAG applications, candidate-ranking engines, and AI-assisted development workflows for Japanese enterprise clients. Previously led full-stack web, .NET/WPF, and iOS/ML engineering deliveries.
+          </p>
+        </div>
 
-					<h4>Actions</h4>
-					<ul class="actions">
-						<li><a href="#" class="button primary">Default</a></li>
-						<li><a href="#" class="button">Default</a></li>
-					</ul>
-					<ul class="actions stacked">
-						<li><a href="#" class="button primary">Default</a></li>
-						<li><a href="#" class="button">Default</a></li>
-					</ul>
-				</section>
+        <div class="relative">
+          <span class="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-slate-600 ring-4 ring-slate-950"></span>
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-lg font-bold text-white">Researcher / Software Developer</h3>
+            <span class="font-mono text-xs text-slate-400">Jul 2011 &ndash; Mar 2015</span>
+          </div>
+          <div class="text-sm font-medium text-slate-400">Digital Signal Processing Laboratory &mdash; University of the Philippines</div>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            Led development of an HMM-based speech recognition and pronunciation evaluation system (80% word-detection accuracy) and automated ML training/testing pipelines, reducing development time by 50%.
+          </p>
+        </div>
 
-				<section>
-					<h3 class="major">Table</h3>
-					<h4>Default</h4>
-					<div class="table-wrapper">
-						<table>
-							<thead>
-								<tr>
-									<th>Name</th>
-									<th>Description</th>
-									<th>Price</th>
-								</tr>
-							</thead>
-							<tbody>
-								<tr>
-									<td>Item One</td>
-									<td>Ante turpis integer aliquet porttitor.</td>
-									<td>29.99</td>
-								</tr>
-								<tr>
-									<td>Item Two</td>
-									<td>Vis ac commodo adipiscing arcu aliquet.</td>
-									<td>19.99</td>
-								</tr>
-								<tr>
-									<td>Item Three</td>
-									<td> Morbi faucibus arcu accumsan lorem.</td>
-									<td>29.99</td>
-								</tr>
-								<tr>
-									<td>Item Four</td>
-									<td>Vitae integer tempus condimentum.</td>
-									<td>19.99</td>
-								</tr>
-								<tr>
-									<td>Item Five</td>
-									<td>Ante turpis integer aliquet porttitor.</td>
-									<td>29.99</td>
-								</tr>
-							</tbody>
-							<tfoot>
-								<tr>
-									<td colspan="2"></td>
-									<td>100.00</td>
-								</tr>
-							</tfoot>
-						</table>
-					</div>
+        <div class="relative">
+          <span class="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-slate-600 ring-4 ring-slate-950"></span>
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-lg font-bold text-white">Technology Consultant &mdash; Global Data Quality Support</h3>
+            <span class="font-mono text-xs text-slate-400">Feb 2010 &ndash; Jul 2011</span>
+          </div>
+          <div class="text-sm font-medium text-slate-400">Hewlett-Packard Asia Pacific</div>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            Investigated production data discrepancies across global SAP repositories and built SQL validation automation that reduced audit time by up to 90%.
+          </p>
+        </div>
 
-					<h4>Alternate</h4>
-					<div class="table-wrapper">
-						<table class="alt">
-							<thead>
-								<tr>
-									<th>Name</th>
-									<th>Description</th>
-									<th>Price</th>
-								</tr>
-							</thead>
-							<tbody>
-								<tr>
-									<td>Item One</td>
-									<td>Ante turpis integer aliquet porttitor.</td>
-									<td>29.99</td>
-								</tr>
-								<tr>
-									<td>Item Two</td>
-									<td>Vis ac commodo adipiscing arcu aliquet.</td>
-									<td>19.99</td>
-								</tr>
-								<tr>
-									<td>Item Three</td>
-									<td> Morbi faucibus arcu accumsan lorem.</td>
-									<td>29.99</td>
-								</tr>
-								<tr>
-									<td>Item Four</td>
-									<td>Vitae integer tempus condimentum.</td>
-									<td>19.99</td>
-								</tr>
-								<tr>
-									<td>Item Five</td>
-									<td>Ante turpis integer aliquet porttitor.</td>
-									<td>29.99</td>
-								</tr>
-							</tbody>
-							<tfoot>
-								<tr>
-									<td colspan="2"></td>
-									<td>100.00</td>
-								</tr>
-							</tfoot>
-						</table>
-					</div>
-				</section>
+        <div class="relative">
+          <span class="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-amber-400 ring-4 ring-slate-950"></span>
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-lg font-bold text-white">B.S. in Computer Engineering (Cum Laude)</h3>
+            <span class="font-mono text-xs text-amber-400">2009</span>
+          </div>
+          <div class="text-sm font-medium text-slate-400">University of the Philippines &bull; 1st Prize, University Research Competition</div>
+        </div>
+      </div>
+    </section>
 
-				<section>
-					<h3 class="major">Buttons</h3>
-					<ul class="actions">
-						<li><a href="#" class="button primary">Primary</a></li>
-						<li><a href="#" class="button">Default</a></li>
-					</ul>
-					<ul class="actions">
-						<li><a href="#" class="button">Default</a></li>
-						<li><a href="#" class="button small">Small</a></li>
-					</ul>
-					<ul class="actions">
-						<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-						<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-					</ul>
-					<ul class="actions">
-						<li><span class="button primary disabled">Disabled</span></li>
-						<li><span class="button disabled">Disabled</span></li>
-					</ul>
-				</section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-16">
+      <div class="rounded-2xl border border-slate-800 bg-gradient-to-br from-slate-900 to-slate-950 p-8 sm:p-10">
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-sky-400">Connect</span>
+        <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">Let&rsquo;s build reliable AI and software systems.</h2>
+        <p class="mt-3 max-w-xl text-sm leading-relaxed text-slate-300">
+          Open to discussing AI Technical Lead, Staff AI Engineer, Software Architect, and Technical Product Owner opportunities in Tokyo/Yokohama, remote global teams, or international relocation roles.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-4 text-sm">
+          <a href="mailto:reg.almonte@gmail.com" class="rounded-lg bg-sky-500 px-5 py-2.5 font-semibold text-slate-950 transition hover:bg-sky-400">
+            reg.almonte@gmail.com
+          </a>
+          <a href="https://github.com/reg-almonte" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-700 bg-slate-900 px-5 py-2.5 font-medium text-slate-200 transition hover:border-slate-500">
+            GitHub Profile
+          </a>
+          <span class="inline-flex items-center px-2 font-mono text-xs text-slate-400">
+            Yokohama, Japan &bull; +81 70-4073-9211
+          </span>
+        </div>
+      </div>
+    </section>
 
-				<section>
-					<h3 class="major">Form</h3>
-					<form method="post" action="#">
-						<div class="fields">
-							<div class="field half">
-								<label for="demo-name">Name</label>
-								<input type="text" name="demo-name" id="demo-name" value="" placeholder="Jane Doe" />
-							</div>
-							<div class="field half">
-								<label for="demo-email">Email</label>
-								<input type="email" name="demo-email" id="demo-email" value=""
-									placeholder="jane@untitled.tld" />
-							</div>
-							<div class="field">
-								<label for="demo-category">Category</label>
-								<select name="demo-category" id="demo-category">
-									<option value="">-</option>
-									<option value="1">Manufacturing</option>
-									<option value="1">Shipping</option>
-									<option value="1">Administration</option>
-									<option value="1">Human Resources</option>
-								</select>
-							</div>
-							<div class="field half">
-								<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-								<label for="demo-priority-low">Low</label>
-							</div>
-							<div class="field half">
-								<input type="radio" id="demo-priority-high" name="demo-priority">
-								<label for="demo-priority-high">High</label>
-							</div>
-							<div class="field half">
-								<input type="checkbox" id="demo-copy" name="demo-copy">
-								<label for="demo-copy">Email me a copy</label>
-							</div>
-							<div class="field half">
-								<input type="checkbox" id="demo-human" name="demo-human" checked>
-								<label for="demo-human">Not a robot</label>
-							</div>
-							<div class="field">
-								<label for="demo-message">Message</label>
-								<textarea name="demo-message" id="demo-message" placeholder="Enter your message"
-									rows="6"></textarea>
-							</div>
-						</div>
-						<ul class="actions">
-							<li><input type="submit" value="Send Message" class="primary" /></li>
-							<li><input type="reset" value="Reset" /></li>
-						</ul>
-					</form>
-				</section>
+  </main>
 
-			</article>
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+    <p>&copy; 2026 Reginald M. Almonte. Built with clean static HTML &amp; Tailwind CSS.</p>
+  </footer>
 
-		</div>
+  <!-- Interactive AI-DLC Explorer Script -->
+  <script>
+    const stages = {
+      requirements: {
+        tag: "STAGE 01 // DISCOVERY & SCOPING",
+        title: "Structured Requirements & Acceptance Criteria",
+        desc: "Specialized analysis agents decompose ambiguous client requests into structured specifications, edge cases, and testable acceptance criteria before a single line of code is generated.",
+        artifacts: [
+          "> /analyze-requirements → Functional & non-functional spec",
+          "> /triage-issue → Root-cause hypothesis & impact boundary"
+        ],
+        gate: "Product Owner & Tech Lead verify scope alignment, data privacy constraints, and priority order before approving sprint execution.",
+        metric: "Goal: Prevent downstream rework & prompt drift"
+      },
+      architecture: {
+        tag: "STAGE 02 // SYSTEM DESIGN",
+        title: "Clean Architectural Boundaries & Task Breakdown",
+        desc: "Architecture agents map domain boundaries, API contracts, security controls, and atomic implementation tasks so deterministic business rules stay isolated from probabilistic LLM calls.",
+        artifacts: [
+          "> /design-architecture → Component & sequence blueprints",
+          "> /plan-sprint → Atomic DevOps tasks with dependencies"
+        ],
+        gate: "Senior engineers review data flow, authentication boundaries, and failure/fallback behavior before code generation begins.",
+        metric: "Goal: Maintainable, decoupled system design"
+      },
+      implementation: {
+        tag: "STAGE 03 // AGENTIC EXECUTION",
+        title: "Context-Aware Code & Test Scaffolding",
+        desc: "Using Claude Code, Dify workflows, and reusable domain skills, engineers pair with specialized coding agents to implement features alongside unit and integration tests.",
+        artifacts: [
+          "> /implement-feature → Scoped code + automated test suite",
+          "> /fix-bug → Regression test reproduction + targeted patch"
+        ],
+        gate: "Automated linters, type checks, and local test suites must pass before opening a Pull Request.",
+        metric: "Goal: High-velocity execution with strict typing"
+      },
+      verification: {
+        tag: "STAGE 04 // SECURITY & CODE REVIEW",
+        title: "Multi-Agent Security & Quality Auditing",
+        desc: "Dedicated review agents inspect diffs against OWASP security rules, secret exposure, error handling, and architectural standards prior to human peer review.",
+        artifacts: [
+          "> /review-pr → Security, logic, and edge-case audit report",
+          "> /verify-tests → Coverage & assertion quality check"
+        ],
+        gate: "Human peer review validates architectural intent and approves merge only after security and QA gates clear.",
+        metric: "Goal: Zero critical security or regression leaks"
+      },
+      release: {
+        tag: "STAGE 05 // RELEASE & BENCHMARKING",
+        title: "Release Engineering & Empirical Evaluation",
+        desc: "Release agents generate changelogs, deployment checklists, and evaluation runs (such as NDCG/Precision benchmarks for search/RAG) to verify production readiness.",
+        artifacts: [
+          "> /prepare-release → Release notes & rollback checklist",
+          "> /run-eval → Ground-truth regression & latency benchmark"
+        ],
+        gate: "Tech Lead signs off on empirical metrics and client demo readiness.",
+        metric: "Goal: Measurable, auditable production quality"
+      }
+    };
 
-		<!-- Footer -->
-		<footer id="footer">
-			<p class="copyright">&copy; Reg Almonte. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-		</footer>
+    const buttons = document.querySelectorAll('.stage-btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const data = stages[btn.dataset.stage];
+        if (!data) return;
 
-	</div>
+        buttons.forEach(b => {
+          b.classList.remove('bg-sky-500', 'text-slate-950', 'font-semibold');
+          b.classList.add('bg-slate-800', 'text-slate-300', 'font-medium');
+        });
+        btn.classList.remove('bg-slate-800', 'text-slate-300', 'font-medium');
+        btn.classList.add('bg-sky-500', 'text-slate-950', 'font-semibold');
 
-	<!-- BG -->
-	<div id="bg"></div>
+        document.getElementById('stage-tag').textContent = data.tag;
+        document.getElementById('stage-title').textContent = data.title;
+        document.getElementById('stage-desc').textContent = data.desc;
+        document.getElementById('stage-gate').textContent = data.gate;
+        document.getElementById('stage-metric').textContent = data.metric;
 
-	<!-- Scripts -->
-	<script src="assets/js/jquery.min.js"></script>
-	<script src="assets/js/browser.min.js"></script>
-	<script src="assets/js/breakpoints.min.js"></script>
-	<script src="assets/js/util.js"></script>
-	<script src="assets/js/main.js"></script>
-
+        const list = document.getElementById('stage-artifacts');
+        list.innerHTML = data.artifacts.map(item => `<li>${item}</li>`).join('');
+      });
+    });
+  </script>
 </body>
 </html>
